@@ -9,9 +9,9 @@ public class VeriCekme {
 
 		Dao dao = new Dao();
 
-		Student student = dao.getStudent(2);
+		Student student = dao.getStudent(1);
 
-		System.out.println(student.getName());
+		System.out.println(student.getOkul().getName());
 
 	}
 
