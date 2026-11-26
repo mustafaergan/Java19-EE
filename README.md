@@ -16,7 +16,7 @@ Java EE eğitiminde yazılan iki örnek proje: Hibernate ile ORM ve veri sorgula
 ## Teknolojiler
 
 - Java 8 (`Hibernate`), Java 6 (`JSF`)
-- Hibernate 5.1, MySQL Connector 5.1, PostgreSQL JDBC 42.0
+- Hibernate 5.1, MySQL Connector 5.1, PostgreSQL JDBC 42.2
 - JSF 2.1 (Mojarra), Servlet 2.5, JSP 2.1, JSTL 1.2
 - Maven
 
